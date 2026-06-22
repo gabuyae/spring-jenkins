@@ -18,7 +18,7 @@ public class SpringJenkinsApplicationTest {
     }
 
     @Test
-    public void applicationClassExists()
+    public void applicationClassExists() {
         assertNotNull(SpringJenkinsApplication.class);
     }
 }
